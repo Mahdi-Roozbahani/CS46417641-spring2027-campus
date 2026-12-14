@@ -4,64 +4,7 @@
     <title>Docs on Class Homepage</title>
     <link>/docs/</link>
     <description>Recent content in Docs on Class Homepage</description>
-    <generator>Hugo -- gohugo.io</generator><atom:link href="/docs/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Categories</title>
-      <link>/docs/grading/categories/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/docs/grading/categories/</guid>
-      <description>Grading Categories # The required course components total 100%. There is no final exam. Teams can earn up to 5 additional course percentage points for exceptional optional work beyond the required team project, for a maximum course score of 105%. The bonus criteria explain what qualifies.
-Component Course weight Quizzes 1–14 15% Midterm exam 10% Individual project 30% Class participation 5% Team project 40% Total 100% Quiz 0 is required preparation but carries no course-grade weight.</description>
-    </item>
-    
-    <item>
-      <title>General</title>
-      <link>/docs/guidelines/general/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/docs/guidelines/general/</guid>
-      <description>General Course Policies # Campus participation and course materials # Participate in scheduled campus class meetings and use the assigned materials to prepare and review. Class participation is worth 5% of your course grade. The instructor takes attendance intermittently during campus class meetings using PointSolutions. When an attendance check opens, submit your response in PointSolutions during class. These checks count toward the 5% class participation grade. Take an active part in class: ask a question about the material, explain your reasoning during an exercise, or build on a classmate’s idea.</description>
-    </item>
-    
-    <item>
-      <title>Office Hours</title>
-      <link>/docs/guidelines/office-hours/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/docs/guidelines/office-hours/</guid>
-      <description>Office Hours # Office hours are optional online help sessions. They do not replace scheduled project reviews.
-Joining a session # A TA announces the session in an Ed thread with the time and any focus topic. Reply with a short, specific question and what you have tried. Do not post private information, complete code, grades, or confidential project data. The TA answers in the thread when useful to the class, or sends a private meeting link when screen sharing or individual discussion is needed.</description>
-    </item>
-    
-    <item>
-      <title>People</title>
-      <link>/docs/course-info/instructors-and-tas/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/docs/course-info/instructors-and-tas/</guid>
-      <description>People # Instructors # Max Mahdi Roozbahani mahdir@gatech.edu Campus Head TAs # Evan Cleveland ecleveland6@gatech.edu Ghazal Mirzazadeh gmirzazadeh3@gatech.edu Richard Koulen rkoulen3@gatech.edu Online Head TAs # Alexander Ford ajf@gatech.edu John Mansfield jmansfield6@gatech.edu Website TAs # Aanya Agarwal aagarwal699@gatech.edu Aaron Wu awu335@gatech.edu Website Alexander Myltsev amyltsev3@gatech.edu Arkishman Ghosh arkighosh0807@gmail.com Ava Norouzinia anorouzinia3@gatech.edu Baran Abbasi babbasi6@gatech.edu Cameron Collins ccollins98@gatech.edu Chengzhi Zhang czhang694@gatech.edu Website Daanish Mehra dmehra32@gatech.edu Website Dylan Barnes dbarnes47@gatech.edu Isaac Legene ilegene3@gatech.</description>
-    </item>
-    
-    <item>
-      <title>Course Schedule (Mahdi)</title>
-      <link>/docs/course-info/course-schedule-mahdi/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/docs/course-info/course-schedule-mahdi/</guid>
-      <description>Schedule # Important
-Unless explicitly stated otherwise, deadlines and due dates listed on this website are 11:59 PM Anywhere on Earth (AoE, UTC-12). AoE does not change for daylight saving time. See AoE conversions and daylight saving guidance. For Canvas assessments, check the exact due and availability closing times in Canvas. Scroll horizontally to see the full schedule table on mobile devices Week Dates Topics Homework Quizzes Project Readings 1 Jan 11th - Jan 15th Course overview (L1) Data analysis toolbox, part 1 (L2) Q0: L1, L2 (warmup) Individual and team projects released: Jan 15th GT Honor Code Heilmeier Catechism GitHub Pages Quickstart YAML Configuration NumPy Tutorial seaborn: statistical data visualization Overleaf for GT students NumPy tutorial 2 Jan 18th - Jan 22nd Official institute holiday &amp;ndash; Martin Luther King, Jr.</description>
-    </item>
-    
-    <item>
-      <title>Project Interview Rules</title>
-      <link>/docs/guidelines/project-interviews/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/docs/guidelines/project-interviews/</guid>
-      <description>Project Interview Rules # These rules apply to both the team midterm interview and the individual final interview.
-Camera and equipment. Every student must keep their camera on and their face visible throughout individual and team interviews unless an approved accommodation provides otherwise. You are responsible for arriving ready. Test your camera, microphone, connection, and meeting software on the device you will use, early enough to fix a problem or arrange another device or location.</description>
-    </item>
-    
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language><atom:link href="/docs/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
