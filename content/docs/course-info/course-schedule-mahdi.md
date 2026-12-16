@@ -1,11 +1,11 @@
 ---
-weight: 30
+weight: 20
 bookFlatSection: true
 bookToc: false
 title: Course Schedule (Mahdi)
 schedulePerson: mroozbahani3
 aliases:
-  - /docs/course-info/course-schedule-mroozbahani3/
+- /docs/course-info/course-schedule-mroozbahani3/
 bookHidden: false
 ---
 # Schedule

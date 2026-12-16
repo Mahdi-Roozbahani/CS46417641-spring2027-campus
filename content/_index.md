@@ -1,7 +1,7 @@
 ---
 title: Machine Learning CS 4641 & 7641 - Spring 2027 - Campus
 type: docs
-weight: 10
+weight: 40
 bookHidden: false
 bookFlatSection: false
 ---
